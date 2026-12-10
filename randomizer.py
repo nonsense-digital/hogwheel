@@ -5,7 +5,7 @@ import random, json, item, sys, math
 # Class that handles the custom weighted randomization and pity system for the wheel
 class Randomizer:
     # base constructor, inits rolls to zero and 2 lists of items to pick from
-    def __init__(self, low_tier:list[Item]=None, high_tier:list[Item]=None):
+    def __init__(self, low_tier:list[Item]=[], high_tier:list[Item]=[]):
         self._low_tier = low_tier
         self._high_tier = high_tier
         self._rolls = 0
