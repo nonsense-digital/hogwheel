@@ -4,5 +4,17 @@
         "fall_speed": 1.0,
         "animation": "grow",
         "animation_speed": 0.2
-    }   
+    },   
+    "poop":{
+        "image": "assets/images/piss.png",
+        "fall_speed": 1.0,
+        "animation": "grow",
+        "animation_speed": 0.2
+    },
+    "fart":{
+        "image": "assets/images/piss.png",
+        "fall_speed": 1.0,
+        "animation": "grow",
+        "animation_speed": 0.2
+    }      
 }

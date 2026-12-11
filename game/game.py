@@ -7,6 +7,7 @@ def game_main():
     c = pygame.time.Clock()
     knob = knob_animation(w, (0, 0))
     ball = ball_animation(w, (0, 0))
+    gacha = pygame.image.load("assets/gacha/base.png").convert_alpha()
 
     running = True
     while running:
@@ -28,7 +29,7 @@ def game_main():
 
         #drawing
         w.fill((240, 255, 250))  # Clear the screen
-        pygame.draw.rect(w, (166, 32, 53), (252, 370, 576, 1320)) #gacha machine
+        w.blit(gacha, (0, 0)) #gacha machine
         knob.draw(ball) #ball is passed through here just so its aninimation can start when the knob finishes. This may be suboptimal
         ball.draw()
         

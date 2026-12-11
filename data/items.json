@@ -2,12 +2,41 @@
     "low_tier": [
         {
             "name": "piss",
-            "chance": 0,
+            "chance": 0.4,
             "image": "assets/images/piss.png",
             "effect": "piss"
+        },
+        {
+            "name": "poop",
+            "chance": 0.4,
+            "image": "assets/images/piss.png",
+            "effect": "poop"
+        },
+        {
+            "name": "fart",
+            "chance": 0.2,
+            "image": "assets/images/piss.png",
+            "effect": "fart"
         }
     ],
     "high_tier": [
-
+        {
+            "name": "golden piss",
+            "chance": 0.3,
+            "image": "assets/images/piss.png",
+            "effect": "piss"
+        },
+        {
+            "name": "golden fart",
+            "chance": 0.69,
+            "image": "assets/images/piss.png",
+            "effect": "fart"
+        },
+        {
+            "name": "golden poop",
+            "chance": 0.01,
+            "image": "assets/images/piss.png",
+            "effect": "fart"
+        }
     ]
 }

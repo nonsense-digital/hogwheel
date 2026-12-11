@@ -30,7 +30,7 @@ class Randomizer:
         return cls(low_tier, high_tier)
     
     # gets a random item from the lists, given the randomizer weight and pity system formula
-    def roll(self) -> Item:
+    def roll(self) -> Item: 
         self._rolls += 1 # increment the roll (1-10)
         chance = 0.23 * math.log(self._rolls) + 0.1 # get odds for a high-tier item
         items = self._high_tier if random.random() <= chance else self._low_tier # randomly determine high or low tier

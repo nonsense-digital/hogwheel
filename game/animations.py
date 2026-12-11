@@ -1,4 +1,10 @@
 import pygame
+from randomizer import Randomizer
+from game.effect import load_from_file
+
+load_from_file("data/fx.json")
+
+randy = Randomizer().from_file("data/items.json") #this is just a placeholder for testing the animation. the randomizer will be used to determine what item is displayed at the end of the animation
 
 #function that initiates the spin sequence
 def roll(w, knob):
@@ -50,6 +56,10 @@ class ball_animation:
             if not(self.current_frame >= len(self.frames) * 4):
                 self.w.blit(self.frames[int(self.current_frame/4)], self.pos)
                 self.current_frame += 1
+            elif self.current_frame == len(self.frames) * 4:
+                print(randy.roll().name) 
+                self.current_frame += 1
             else:
                 self.w.blit(self.frames[len(self.frames) - 1], self.pos) #once th animation finished, it sits on the last frame until input is recieved
+
 

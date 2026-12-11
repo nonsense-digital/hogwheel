@@ -1,1 +1,7 @@
 .venv
+game/__pycache__/animations.cpython-312.pyc
+game/__pycache__/effect.cpython-312.pyc
+game/__pycache__/game.cpython-312.pyc
+.gitignore
+__pycache__/item.cpython-312.pyc
+__pycache__/randomizer.cpython-312.pyc
