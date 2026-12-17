@@ -3,7 +3,6 @@ from randomizer import Randomizer
 from game.effect import load_from_file
 
 load_from_file("data/fx.json")
-
 randy = Randomizer().from_file("data/items.json") #this is just a placeholder for testing the animation. the randomizer will be used to determine what item is displayed at the end of the animation
 
 #function that initiates the spin sequence
@@ -57,9 +56,27 @@ class ball_animation:
                 self.w.blit(self.frames[int(self.current_frame/4)], self.pos)
                 self.current_frame += 1
             elif self.current_frame == len(self.frames) * 4:
-                print(randy.roll().name) 
                 self.current_frame += 1
+                self.w.blit(self.frames[len(self.frames) - 1], self.pos)
+                return randy.roll()
             else:
                 self.w.blit(self.frames[len(self.frames) - 1], self.pos) #once th animation finished, it sits on the last frame until input is recieved
+
+    def stop(self, again):
+        self.current_frame = 0
+        self.move = False
+        if again and randy.rolls <= 10:
+            print("again " + str(randy.rolls))
+        else: 
+            randy.reset()
+            print("poop")
+
+def draw_fx(w, fx, font):
+    text = font.render(fx.name, True, (90, 60, 10))
+    text_rect = text.get_rect(center=(w.get_width()/2, w.get_height()/2))
+    img_rect = fx.image.get_rect(center=(w.get_width()/2, w.get_height()/2))
+    w.blit(fx.image, img_rect)
+    w.blit(text, text_rect)
+    
 
 
